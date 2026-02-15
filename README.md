@@ -1,13 +1,13 @@
-# Hi, I'm Vladyslav 👋
+# Hi, I'm Vladyslav
 
 Java Backend Developer focused on building scalable applications.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Backend:** Java, Spring Boot, PostgreSQL, Redis, Apache Kafka  
 **Tools:** Docker, Git, Flyway, JUnit, Mockito
 
-## 🚀 Featured Project
+## Featured Project
 
 **[Badistration](https://badistration.com)** — Badminton tournament registration system built with Spring Boot, PostgreSQL, and Redis.
 
