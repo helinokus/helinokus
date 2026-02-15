@@ -1,4 +1,15 @@
-## Hi there 👋
+# Hi, I'm Vladyslav 👋
+
+Java Backend Developer focused on building scalable applications.
+
+## 🛠 Tech Stack
+
+**Backend:** Java, Spring Boot, PostgreSQL, Redis, Apache Kafka  
+**Tools:** Docker, Git, Flyway, JUnit, Mockito
+
+## 🚀 Featured Project
+
+**[Badistration](https://badistration.com)** — Badminton tournament registration system built with Spring Boot, PostgreSQL, and Redis.
 
 <!--
 **helinokus/helinokus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
